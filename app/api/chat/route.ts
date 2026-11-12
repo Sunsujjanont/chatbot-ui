@@ -9,9 +9,13 @@ type ChatRequestBody = {
   messages?: ChatMessage[];
 };
 
+//const OLLAMA_BASE_URL =
+//  process.env.OLLAMA_BASE_URL || 'https://ritardando-bulbar-kendal.ngrok-free.dev';  
+//const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'bai-bot';
+
 const OLLAMA_BASE_URL =
-  process.env.OLLAMA_BASE_URL || 'http://localhost:11434';
-const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'bai-bot';
+  process.env.OLLAMA_BASE_URL || 'http://localhost:11434';  // เปลี่ยนเป็น URL ของ Ollama API ของคุณ
+const OLLAMA_MODEL = process.env.OLLAMA_MODEL || 'llama3.2';
 
 export async function POST(request: Request): Promise<Response> {
   try {
